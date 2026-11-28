@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#241b17">
+<title>TOUS BREAD LIFE | Seoul-inspired Café & Bakery</title>
+<meta name="description" content="Freshly baked breads, Korean-inspired meals, pastries and coffee at Tous Bread Life.">
+<style>
+:root{--ink:#241b17;--cream:#fffaf1;--gold:#c69b55;--muted:#786b60;--paper:#f5ecdf}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+header{background:#241b17;color:#fffaf1;padding:16px 6%;display:flex;align-items:center;justify-content:space-between;gap:16px;position:sticky;top:0;z-index:5}
+.logo{font-family:Georgia,serif;font-size:22px;letter-spacing:2px;font-weight:bold}.logo span{color:#d8b477}
+nav{display:flex;gap:20px;flex-wrap:wrap}nav a{color:#fffaf1;text-decoration:none;font-size:13px}nav a:hover{color:#e5c58f}
+.hero{min-height:500px;padding:80px 7%;display:flex;align-items:center;background:linear-gradient(90deg,rgba(25,18,14,.82),rgba(25,18,14,.25)),url('https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1800&q=85') center/cover;color:white}
+.hero-content{max-width:620px}.eyebrow{color:#e7c58d;letter-spacing:4px;font-size:12px;font-weight:bold}.hero h1{font:clamp(42px,7vw,76px)/1.04 Georgia,serif;margin:16px 0}.hero p{font-size:17px;max-width:500px;color:#f7eee4}
+.btn{display:inline-block;background:var(--gold);color:#241b17;text-decoration:none;padding:13px 23px;border-radius:2px;font-weight:bold;margin:10px 8px 0 0}.btn.outline{background:transparent;border:1px solid #fff;color:#fff}
+section{padding:64px 7%}.section-head{text-align:center;margin:0 auto 32px;max-width:680px}.section-head small{color:#a77b3f;letter-spacing:3px;font-weight:bold}.section-head h2{font:clamp(30px,4vw,43px) Georgia,serif;margin:8px 0}.section-head p{color:var(--muted);margin:0}
+.intro{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}.intro img{width:100%;height:330px;object-fit:cover}.intro h2{font:38px Georgia,serif}.intro p{color:var(--muted)}
+.menu-section{background:var(--paper)}.menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.menu-card{background:var(--cream);overflow:hidden;border:1px solid #e8dccb}.menu-card img{width:100%;height:175px;object-fit:cover;display:block}.menu-info{padding:16px}.menu-info h3{font:21px Georgia,serif;margin:0 0 5px}.menu-info p{font-size:13px;color:var(--muted);min-height:42px;margin:0 0 10px}.price{color:#9a6d30;font-weight:bold;font-size:17px}
+.menu-category{font:27px Georgia,serif;margin:35px 0 16px;border-bottom:1px solid #d8c8b3;padding-bottom:8px}
+.specials{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.special{padding:25px;background:#2b211c;color:#fffaf1;text-align:center}.special h3{font:23px Georgia,serif;color:#e7c58d;margin:5px}.special p{font-size:14px;color:#e9ded2}
+.visit{background:#2b211c;color:#fffaf1;text-align:center}.visit p{color:#e9ded2}.visit .btn{margin-top:18px}
+footer{padding:24px 7%;background:#1b1411;color:#cfc1b2;text-align:center;font-size:13px}
+@media(max-width:760px){header{align-items:flex-start;flex-direction:column}nav{gap:12px}.hero{min-height:440px;padding:65px 7%}.intro{grid-template-columns:1fr}.menu-grid{grid-template-columns:repeat(2,1fr)}.specials{grid-template-columns:1fr}}
+@media(max-width:480px){.menu-grid{grid-template-columns:1fr}.menu-card img{height:210px}section{padding:48px 6%}.logo{font-size:19px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">TOUS <span>BREAD LIFE</span></div>
+  <nav><a href="#home">Home</a><a href="#about">Our Story</a><a href="#menu">Menu</a><a href="#specials">Best Sellers</a><a href="#visit">Visit Us</a></nav>
+</header>
+<main>
+<section class="hero" id="home"><div class="hero-content">
+  <div class="eyebrow">SEOUL-INSPIRED CAFÉ & BAKERY</div>
+  <h1>A Little Taste of Seoul, Fresh from Our Oven.</h1>
+  <p>Freshly baked happiness, comforting meals and handcrafted coffee. Make every day a little more delicious with Tous Bread Life.</p>
+  <a class="btn" href="#menu">EXPLORE OUR MENU</a><a class="btn outline" href="#visit">CONTACT US</a>
+</div></section>
+<section id="about"><div class="intro">
+  <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1000&q=85" alt="Fresh bakery pastries">
+  <div><small class="eyebrow">BAKED WITH LOVE</small><h2>Good bread. Good coffee. Good days.</h2><p>At Tous Bread Life, we bring together the cozy charm of a Seoul café and the comfort of freshly baked favorites. From buttery croissants to satisfying Korean-inspired meals, there's something delicious waiting for you.</p><p>Come for a quick coffee, stay for a slow and happy moment.</p></div>
+</div></section>
+<section class="menu-section" id="menu">
+ <div class="section-head"><small>MADE FRESH, SERVED WITH LOVE</small><h2>Our Complete Menu</h2><p>Sample menu and prices in Philippine pesos. Final prices may be adjusted to your ingredients and location.</p></div>
+ <h3 class="menu-category">🥐 Breads & Bakery</h3>
+ <div class="menu-grid">
+  <article class="menu-card"><img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=700&q=80" alt="Butter croissant"><div class="menu-info"><h3>Classic Butter Croissant</h3><p>Flaky, golden layers with rich butter aroma.</p><div class="price">₱85</div></div></article>
+  <article class="menu-card"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=80" alt="Fresh artisan bread"><div class="menu-info"><h3>Milk Cream Bread</h3><p>Soft, fluffy bread with creamy milk filling.</p><div class="price">₱75</div></div></article>
+  <article class="menu-card"><img src="https://images.unsplash.com/photo-1608198093002-ad4e005484df?auto=format&fit=crop&w=700&q=80" alt="Cinnamon roll"><div class="menu-info"><h3>Cinnamon Roll</h3><p>Soft swirl with cinnamon sugar and icing.</p><div class="price">₱95</div></div></article>
+  <article class="menu-card"><img src="https://images.unsplash.com/photo-1603532648955-039310d9ed75?auto=format&fit=crop&w=700&q=80" alt="Garlic bread"><div class="menu-info"><h3>Korean Cream Cheese Garlic Bread</h3><p>Toasted bread, garlic butter and cream cheese.</p><div class="price">₱120</div></div></article>
+  <article class="menu-card"><img src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?auto=format&fit=crop&w=700&q=80" alt="Chocolate pastry"><div class="menu-info"><h3>Chocolate Danish</h3><p>Buttery pastry filled with smooth chocolate.</p><div class="price">₱95</div></div></article>
+  <article class="menu-card"><img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=700&q=80" alt="Strawberry pastry"><div class="menu-info"><h3>Strawberry Cream Bun</h3><p>Soft bun with light cream and strawberry.</p><div class="price">₱110</div></div></article>
+ </div>
+ <h3 class="menu-category">🍰 Cakes & Desserts</h3>
+ <div class="menu-grid">
+  <article class="menu-card"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=700&q=80" alt="Chocolate cake"><div class="menu-info"><h3>Belgian Chocolate Cake</h3><p>Moist chocolate layers with rich ganache.</p><div class="price">₱165 / slice</div></div></article>
+  <article class="menu-card"><img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=700&q=80" alt="Cheesecake"><div class="menu-info"><h3>New York Cheesecake</h3><p>Creamy cheesecake on a buttery crumb base.</p><div class="price">₱155 / slice</div></div></article>
+  <article class="menu-card"><img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=700&q=80" alt="Cupcakes"><div class="menu-info"><h3>Vanilla Cloud Cupcake</h3><p>Vanilla sponge topped with fluffy frosting.</p><div class="price">₱75</div></div></article>
+ </div>
+ <h3 class="menu-category">🍜 Korean-Inspired Meals</h3>
+ <div class="menu-grid">
+  <article class="menu-card"><img src="https://images.unsplash.com/photo-1569058242253-92a9c755a0ec?auto=format&fit=crop&w=700&q=80" alt="Bibimbap bowl"><div class="menu-info"><h3>Beef Bibimbap</h3><p>Rice bowl with beef, vegetables, egg and gochujang.</p><div class="price">₱229</div></div></article>
+  <article class="menu-card"><img src="https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=700&q=80" alt="Korean fried chicken"><div class="menu-info"><h3>Korean Sweet & Spicy Chicken</h3><p>Crispy chicken glazed in a sweet-spicy Korean sauce, with rice.</p><div class="price">₱199</div></div></article>
+  <article class="menu-card"><img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=700&q=80" alt="Ramen"><div class="menu-info"><h3>Kimchi Ramen</h3><p>Warm noodle soup with kimchi and vegetables.</p><div class="price">₱189</div></div></article>
+  <article class="menu-card"><img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=700&q=80" alt="Grilled sandwich"><div class="menu-info"><h3>Bulgogi Melt Sandwich</h3><p>Seasoned beef, melted cheese and toasted bread.</p><div class="price">₱179</div></div></article>
+  <article class="menu-card"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=700&q=80" alt="Tteokbokki"><div class="menu-info"><h3>Cheesy Tteokbokki</h3><p>Chewy rice cakes in a savory Korean chili sauce.</p><div class="price">₱169</div></div></article>
+  <article class="menu-card"><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=700&q=80" alt="Fresh salad"><div class="menu-info"><h3>Seoul Garden Salad</h3><p>Fresh greens, seasonal vegetables and sesame dressing.</p><div class="price">₱149</div></div></article>
+ </div>
+ <h3 class="menu-category">☕ Coffee & Drinks</h3>
+ <div class="menu-grid">
+  <article class="menu-card"><img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=700&q=80" alt="Iced latte"><div class="menu-info"><h3>Iced Café Latte</h3><p>Espresso and chilled milk over ice.</p><div class="price">₱125</div></div></article>
+  <article class="menu-card"><img src="https://images.unsplash.com/photo-1515823064-d6e0c04616a7?auto=format&fit=crop&w=700&q=80" alt="Matcha latte"><div class="menu-info"><h3>Matcha Latte</h3><p>Earthy Japanese matcha blended with milk.</p><div class="price">₱145</div></div></article>
+  <article class="menu-card"><img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=700&q=80" alt="Iced tea"><div class="menu-info"><h3>Korean Peach Iced Tea</h3><p>Refreshing peach tea served chilled.</p><div class="price">₱110</div></div></article>
+  <article class="menu-card"><img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=700&q=80" alt="Strawberry smoothie"><div class="menu-info"><h3>Strawberry Cream Frappe</h3><p>Blended strawberry drink with creamy topping.</p><div class="price">₱155</div></div></article>
+  <article class="menu-card"><img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=700&q=80" alt="Hot cappuccino"><div class="menu-info"><h3>Hot Cappuccino</h3><p>Espresso topped with silky steamed milk foam.</p><div class="price">₱125</div></div></article>
+  <article class="menu-card"><img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=700&q=80" alt="Fruit soda"><div class="menu-info"><h3>Yuzu Sparkling Soda</h3><p>Citrusy, bubbly and refreshingly bright.</p><div class="price">₱115</div></div></article>
+ </div>
+</section>
+<section id="specials"><div class="section-head"><small>THE CROWD FAVORITES</small><h2>Best Sellers & Combos</h2><p>Perfect pairings for your café break.</p></div>
+ <div class="specials"><div class="special"><h3>Seoul Morning Set</h3><p>Butter croissant + hot café latte</p><strong>₱179</strong></div><div class="special"><h3>K-Meal Combo</h3><p>Sweet & spicy chicken rice bowl + iced tea</p><strong>₱249</strong></div><div class="special"><h3>Sweet Little Break</h3><p>Cheesecake slice + iced latte</p><strong>₱249</strong></div></div>
+</section>
+<section class="visit" id="visit"><small class="eyebrow">COME SAY HELLO</small><h2 style="font:40px Georgia,serif">Your happy place starts here.</h2><p>Visit Tous Bread Life for fresh bakery treats, Korean-inspired comfort food and coffee.</p><p><strong>Address:</strong> Add your café address here<br><strong>Opening hours:</strong> Add your daily business hours<br><strong>Phone / Messenger:</strong> Add your contact details</p><a class="btn" href="https://www.facebook.com/" target="_blank" rel="noopener">MESSAGE US ON FACEBOOK</a></section>
+</main>
+<footer>© 2026 Tous Bread Life. Freshly baked, happily shared. <br><small>Menu photos are illustrative. Prices and availability are sample details and should be confirmed by the café.</small></footer>
+</body>
+</html>
